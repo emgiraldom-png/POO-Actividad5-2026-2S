@@ -1,0 +1,34 @@
+Nombre = Pedro
+Apellidos = Pérez
+Cargo = Directivo
+Género = Masculino
+Salario por día = 80,000
+Días trabajados = 30
+Otros ingresos = 200,000
+Pagos por salud = 150,000
+Aporte pensiones = 160,000
+Salario mensual = 2,290,000
+
+Nombre = Ana
+Apellidos = Gómez
+Cargo = Operativo
+Género = Femenino
+Salario por día = 60,000
+Días trabajados = 28
+Otros ingresos = 100,000
+Pagos por salud = 110,000
+Aporte pensiones = 120,000
+Salario mensual = 1,550,000
+
+Nombre = Luis
+Apellidos = Ríos
+Cargo = Estratégico
+Género = Masculino
+Salario por día = 70,000
+Días trabajados = 25
+Otros ingresos = 0
+Pagos por salud = 90,000
+Aporte pensiones = 95,000
+Salario mensual = 1,565,000
+
+Total nómina = 5,405,000
